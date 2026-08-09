@@ -1,669 +1,863 @@
-<!-- Hosted on GitHub Pages: mdabadulhaque.github.io -->
-<!--
-  README (edit guide):
-  1. Search for "UPDATE THIS" comments throughout the file — these mark every spot meant to be personalized.
-  2. Replace cv.pdf with your own resume file in the same folder as this index.html.
-  3. Replace video-placeholder / image-placeholder divs in the Project Gallery with your real <iframe> embeds or <img> tags.
-  4. Update WhatsApp number, email, and LinkedIn URL in the Contact section and Hero buttons.
-  5. To deploy: push this folder to a GitHub repo, enable GitHub Pages on the main branch, done.
--->
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Toyota Technician Md Abadul Haque | TEAM 21 Certified | Global Opportunities</title>
-<meta name="description" content="TESDA NC II Certified Toyota TEAM 21 Automotive Technician from TMP Tech Philippines. 640 Hours OJT. Open to UAE, Saudi Arabia, Malaysia & Worldwide.">
-<meta name="keywords" content="Toyota Technician, TEAM 21, TESDA NC II, TMP Tech, Automotive, Philippines, UAE Jobs, Saudi Jobs">
+<title>Md Abadul Haque | Toyota TEAM 21 Automotive Technician</title>
+<meta name="description" content="TESDA NC II Certified Toyota TEAM 21 Automotive Technician from TMP Tech Philippines, Batch 25. 640 hours dealership OJT. Open to opportunities in UAE, Saudi Arabia, Malaysia and worldwide.">
+<meta name="keywords" content="Toyota Technician, TEAM 21, TESDA NC II, TMP Tech, Automotive Technician Philippines, UAE Jobs, Saudi Jobs">
 <meta name="author" content="Md Abadul Haque">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23EB0A1E'/%3E%3Ctext x='50' y='68' font-size='58' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'%3EH%3C/text%3E%3C/svg%3E">
 
-<!-- Favicon: wrench emoji as inline SVG -->
-<link rel="icon" href="https://1drv.ms/i/c/b5d53d48e9e16f7a/IQCzOANzOE8VTbsxbXhAjwAMAXnMMBQdheMFf8vy0PS8X8w?e=slxaNh">
-
-<!-- Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-<!-- FontAwesome -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-<!-- TailwindCSS -->
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-  tailwind.config = {
-    darkMode: 'class',
-    theme: {
-      extend: {
-        colors: {
-          primary: '#EB0A1E',
-          'primary-dark': '#B8081A',
-          secondary: '#000000',
-          accent: '#F3F4F6',
-          'surface-dark': '#0F172A',
-          'surface-dark-2': '#16213E',
-          'text-dark': '#F1F5F9',
-          'text-light': '#1F2937'
-        },
-        fontFamily: {
-          heading: ['Montserrat', 'sans-serif'],
-          body: ['Poppins', 'sans-serif']
-        }
-      }
-    }
-  }
-</script>
-
-<!-- QRCode.js -->
 <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
 
 <style>
-  /* ===== Base ===== */
-  html { scroll-behavior: smooth; }
-  body { font-family: 'Poppins', sans-serif; }
-  h1, h2, h3, h4, .font-heading { font-family: 'Montserrat', sans-serif; }
-
-  @media (prefers-reduced-motion: reduce) {
-    * { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+  :root {
+    --red: #eb0a1e;
+    --red-dark: #b8081a;
+    --ink: #101012;
+    --ink-soft: #3a3a3d;
+    --paper: #ffffff;
+    --cloud: #f6f6f8;
+    --line: rgba(16, 16, 18, 0.08);
+    --muted: #6b6d76;
+    --radius-lg: 20px;
+    --radius-md: 14px;
+    --shadow-soft: 0 20px 45px -25px rgba(16, 16, 18, 0.35);
+    --shadow-lift: 0 30px 60px -20px rgba(235, 10, 30, 0.25);
+    --wrap: 1180px;
   }
 
-  /* ===== Hero profile photo ===== */
-  .profile-circle {
-    display: block;
-    width: 150px;
-    height: 150px;
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    color: var(--ink-soft);
+    background: var(--paper);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; color: var(--ink); margin: 0; }
+  p { margin: 0; }
+  a { color: inherit; text-decoration: none; }
+  ul { margin: 0; padding: 0; list-style: none; }
+  img { max-width: 100%; display: block; }
+  button { font-family: inherit; cursor: pointer; border: none; background: none; }
+
+  .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 24px; }
+  .section { padding: 110px 0; }
+  .section--tight { padding: 90px 0; }
+  .section--muted { background: var(--cloud); }
+
+  .eyebrow {
+    display: inline-block;
+    color: var(--red);
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+  }
+
+  .heading {
+    font-size: clamp(28px, 3.4vw, 40px);
+    font-weight: 800;
+    line-height: 1.2;
+    position: relative;
+    padding-bottom: 18px;
+    margin-bottom: 46px;
+  }
+  .heading::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 58px;
+    height: 4px;
+    border-radius: 3px;
+    background: var(--red);
+  }
+  .heading--center { text-align: center; margin-left: auto; margin-right: auto; }
+  .heading--center::after { left: 50%; transform: translateX(-50%); }
+
+  /* reveal on scroll */
+  .reveal { opacity: 0; transform: translateY(28px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.in-view { opacity: 1; transform: translateY(0); }
+
+  /* ---------- NAVBAR ---------- */
+  .site-header {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 500;
+    background: rgba(255, 255, 255, 0.72);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--line);
+    transition: box-shadow .3s ease;
+  }
+  .site-header.scrolled { box-shadow: 0 6px 30px -18px rgba(0,0,0,.35); }
+
+  .nav {
+    max-width: var(--wrap);
+    margin: 0 auto;
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 19px;
+    color: var(--ink);
+  }
+  .brand i {
+    color: var(--red);
+    animation: spin 16s linear infinite;
+  }
+  .brand span { color: var(--red); }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+    list-style: none;
+  }
+  .nav-links a {
+    position: relative;
+    font-size: 13.5px;
+    font-weight: 600;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    padding-bottom: 4px;
+  }
+  .nav-links a::after {
+    content: '';
+    position: absolute;
+    left: 0; bottom: 0;
+    width: 0; height: 2px;
+    background: var(--red);
+    transition: width .25s ease;
+  }
+  .nav-links a:hover { color: var(--ink); }
+  .nav-links a:hover::after { width: 100%; }
+
+  .menu-toggle {
+    display: none;
+    width: 42px; height: 42px;
+    border-radius: 10px;
+    background: var(--cloud);
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+  }
+
+  .mobile-nav {
+    position: fixed;
+    inset: 0;
+    background: var(--ink);
+    z-index: 600;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    clip-path: circle(0% at 100% 0%);
+    transition: clip-path .55s cubic-bezier(.65,0,.35,1);
+  }
+  .mobile-nav.open { clip-path: circle(150% at 100% 0%); }
+  .mobile-nav a {
+    color: #fff;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 26px;
+  }
+  .mobile-nav a:hover { color: var(--red); }
+  .mobile-close {
+    position: absolute;
+    top: 24px; right: 24px;
+    width: 42px; height: 42px;
+    border-radius: 10px;
+    background: rgba(255,255,255,.1);
+    color: #fff;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px;
+  }
+
+  /* ---------- HERO ---------- */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    padding: 140px 24px 80px;
+    position: relative;
+    background: #0a0a0a;
+    background-image:
+      linear-gradient(rgba(6,6,7,.82), rgba(6,6,7,.9)),
+      repeating-linear-gradient(0deg, rgba(235,10,30,.07) 0, rgba(235,10,30,.07) 1px, transparent 1px, transparent 60px),
+      repeating-linear-gradient(90deg, rgba(235,10,30,.07) 0, rgba(235,10,30,.07) 1px, transparent 1px, transparent 60px),
+      radial-gradient(circle at 78% 22%, rgba(235,10,30,.3), transparent 45%);
+    overflow: hidden;
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(235,10,30,.14);
+    border: 1px solid rgba(235,10,30,.4);
+    backdrop-filter: blur(6px);
+    color: #ff5a67;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: .05em;
+    text-transform: uppercase;
+    padding: 9px 20px;
+    border-radius: 999px;
+    margin-bottom: 34px;
+    animation: pulseGlow 2.6s ease-in-out infinite;
+  }
+  @keyframes pulseGlow {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(235,10,30,.35); }
+    50% { box-shadow: 0 0 0 9px rgba(235,10,30,0); }
+  }
+
+  .hero-photo {
+    width: 156px;
+    height: 156px;
     border-radius: 50%;
     object-fit: cover;
-    border: 4px solid #ffffff;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
-    margin: 0 auto 1.5rem auto;
+    border: 4px solid rgba(255,255,255,.9);
+    box-shadow: 0 0 0 8px rgba(235,10,30,.18), 0 20px 50px rgba(0,0,0,.5);
+    margin-bottom: 28px;
   }
 
-  @media (max-width: 640px) {
-    .profile-circle {
-      width: 110px;
-      height: 110px;
-      margin-bottom: 1.25rem;
-    }
+  .hero h1 {
+    color: #fff;
+    font-size: clamp(34px, 6vw, 66px);
+    font-weight: 900;
+    line-height: 1.08;
+    margin-bottom: 10px;
+  }
+  .hero h2 {
+    color: #dfe1e6;
+    font-weight: 600;
+    font-size: clamp(17px, 2.4vw, 26px);
+    max-width: 720px;
+    margin-bottom: 18px;
+  }
+  .hero-tagline {
+    color: #a8abb4;
+    font-size: 14.5px;
+    max-width: 560px;
+    margin-bottom: 40px;
+    line-height: 1.7;
   }
 
-  /* ===== Scroll reveal ===== */
-  .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
-  .reveal.is-visible { opacity: 1; transform: translateY(0); }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
 
-  /* ===== Hero blueprint background (UPDATE THIS: swap for a real workshop photo if desired) ===== */
-  .hero-bg {
-    background-color: #0a0a0a;
-    background-image:
-      linear-gradient(rgba(0,0,0,0.78), rgba(0,0,0,0.86)),
-      repeating-linear-gradient(0deg, rgba(235,10,30,0.06) 0px, rgba(235,10,30,0.06) 1px, transparent 1px, transparent 64px),
-      repeating-linear-gradient(90deg, rgba(235,10,30,0.06) 0px, rgba(235,10,30,0.06) 1px, transparent 1px, transparent 64px),
-      radial-gradient(circle at 75% 30%, rgba(235,10,30,0.25), transparent 45%);
-    background-size: cover, 64px 64px, 64px 64px, cover;
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 14px 26px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 14.5px;
+    transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
   }
+  .btn-primary { background: var(--red); color: #fff; box-shadow: 0 14px 30px -12px rgba(235,10,30,.6); }
+  .btn-primary:hover { background: var(--red-dark); transform: translateY(-2px); }
+  .btn-light { background: #fff; color: var(--ink); }
+  .btn-light:hover { transform: translateY(-2px); background: #f0f0f2; }
+  .btn-whatsapp { background: #25d366; color: #fff; }
+  .btn-whatsapp:hover { transform: translateY(-2px); filter: brightness(1.05); }
 
-  /* ===== Scroll-down indicator ===== */
-  .scroll-indicator { animation: scrollBounce 2s infinite; }
-  @keyframes scrollBounce {
-    0%, 100% { transform: translateY(0); opacity: 0.6; }
-    50% { transform: translateY(10px); opacity: 1; }
+  .scroll-cue {
+    position: absolute;
+    bottom: 32px;
+    color: rgba(255,255,255,.55);
+    font-size: 22px;
+    animation: bob 2s ease-in-out infinite;
   }
+  @keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(9px); } }
 
-  /* ===== Gear spin accent (signature element) ===== */
-  .gear-spin { animation: gearSpin 18s linear infinite; transform-origin: center; }
-  @keyframes gearSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+  /* ---------- ABOUT ---------- */
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 60px;
+    align-items: start;
+  }
+  .about-copy p { line-height: 1.85; margin-bottom: 20px; font-size: 15.5px; }
+  .about-copy p:last-child { margin-bottom: 0; }
 
-  /* ===== Underline accent on section headings ===== */
-  .heading-accent { position: relative; display: inline-block; }
-  .heading-accent::after {
+  .stat-stack { display: flex; flex-direction: column; gap: 18px; }
+  .stat-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background: var(--cloud);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    padding: 22px 24px;
+    transition: transform .3s ease, box-shadow .3s ease;
+  }
+  .stat-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-soft); }
+  .stat-card i { font-size: 26px; color: var(--red); }
+  .stat-card strong { display: block; font-family: 'Montserrat', sans-serif; font-size: 22px; font-weight: 800; color: var(--ink); }
+  .stat-card span { font-size: 13px; color: var(--muted); }
+
+  /* ---------- TIMELINE ---------- */
+  .timeline { position: relative; padding-left: 34px; max-width: 780px; margin: 0 auto; }
+  .timeline::before {
     content: '';
-    position: absolute; left: 0; bottom: -10px;
-    width: 56px; height: 4px; border-radius: 4px;
-    background: #EB0A1E;
+    position: absolute;
+    left: 7px; top: 6px; bottom: 6px;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--red), rgba(235,10,30,.15));
+  }
+  .timeline-item { position: relative; margin-bottom: 34px; }
+  .timeline-item:last-child { margin-bottom: 0; }
+  .timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -34px; top: 26px;
+    width: 16px; height: 16px;
+    border-radius: 50%;
+    background: var(--red);
+    border: 4px solid #fff;
+    box-shadow: 0 0 0 3px var(--line);
+  }
+  .timeline-card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    padding: 28px 30px;
+    box-shadow: var(--shadow-soft);
+    transition: transform .3s ease;
+  }
+  .timeline-card:hover { transform: translateY(-4px); }
+  .timeline-date { color: var(--red); font-weight: 700; font-size: 12.5px; letter-spacing: .06em; text-transform: uppercase; margin-bottom: 6px; }
+  .timeline-card h3 { font-size: 19px; font-weight: 700; margin-bottom: 4px; }
+  .timeline-sub { color: var(--muted); font-size: 13.5px; margin-bottom: 16px; }
+  .timeline-card ul { display: flex; flex-direction: column; gap: 9px; }
+  .timeline-card li { font-size: 14px; color: var(--ink-soft); display: flex; gap: 10px; align-items: flex-start; }
+  .timeline-card li i { color: var(--red); margin-top: 3px; }
+
+  /* ---------- SKILLS ---------- */
+  .skill-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; margin-bottom: 50px; }
+  .skill-card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    padding: 28px 24px;
+    box-shadow: var(--shadow-soft);
+    transition: transform .3s ease, border-color .3s ease;
+  }
+  .skill-card:hover { transform: translateY(-6px); border-color: rgba(235,10,30,.35); }
+  .skill-card i { font-size: 24px; color: var(--red); margin-bottom: 16px; }
+  .skill-card h3 { font-size: 16.5px; font-weight: 700; margin-bottom: 12px; }
+  .skill-card li { font-size: 13.5px; color: var(--muted); padding: 3px 0; }
+
+  .cert-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 56px; }
+  .cert-chip {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--cloud);
+    border-radius: 10px;
+    padding: 14px 16px;
+    font-size: 13.5px;
+    font-weight: 500;
+  }
+  .cert-chip i { color: var(--red); }
+
+  .tag-row { display: flex; flex-wrap: wrap; gap: 10px; }
+  .tag {
+    background: var(--ink);
+    color: #fff;
+    font-size: 12.5px;
+    font-weight: 500;
+    padding: 9px 18px;
+    border-radius: 999px;
   }
 
-  /* ===== Cards ===== */
-  .stat-card, .timeline-card, .skill-card, .project-card, .contact-card {
-    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  /* ---------- PORTFOLIO ---------- */
+  .portfolio-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+  .portfolio-card {
+    background: #fff;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow-soft);
+    transition: transform .3s ease;
   }
-  .stat-card:hover, .skill-card:hover, .project-card:hover, .contact-card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 20px 40px -12px rgba(0,0,0,0.18);
+  .portfolio-card:hover { transform: translateY(-6px); }
+  .portfolio-media {
+    height: 190px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: #9a9ca3;
+    font-size: 13px;
+    font-weight: 500;
+    background: repeating-linear-gradient(45deg, #eeeef0, #eeeef0 10px, #f7f7f8 10px, #f7f7f8 20px);
   }
+  .portfolio-media i { font-size: 24px; }
+  .portfolio-body { padding: 20px 22px; }
+  .portfolio-body h3 { font-size: 16px; font-weight: 700; margin-bottom: 6px; }
+  .portfolio-body p { font-size: 13px; color: var(--muted); }
 
-  /* ===== Placeholders ===== */
-  .video-placeholder, .image-placeholder {
+  /* ---------- CONTACT ---------- */
+  .contact-intro { text-align: center; max-width: 640px; margin: 0 auto 56px; }
+  .contact-intro p { color: var(--muted); font-size: 15px; line-height: 1.8; margin-top: 16px; }
+
+  .contact-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-bottom: 60px; }
+  .contact-card {
+    background: var(--cloud);
+    border-radius: var(--radius-md);
+    padding: 26px 20px;
+    text-align: center;
+    transition: transform .3s ease, box-shadow .3s ease;
+  }
+  .contact-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-soft); }
+  .contact-card i { font-size: 24px; color: var(--red); margin-bottom: 12px; }
+  .contact-card strong { display: block; font-size: 13.5px; font-weight: 600; margin-bottom: 4px; }
+  .contact-card span { font-size: 12px; color: var(--muted); word-break: break-word; }
+
+  .cv-panel {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 40px;
+    align-items: center;
+    background: var(--ink);
+    color: #fff;
+    border-radius: var(--radius-lg);
+    padding: 50px;
+  }
+  .cv-panel h3 { color: #fff; font-size: 24px; font-weight: 700; margin-bottom: 10px; }
+  .cv-panel p { color: #b7b8bd; font-size: 14px; margin-bottom: 22px; line-height: 1.7; }
+
+  .qr-block { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+  .qr-block h4 { color: #b7b8bd; font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+  #qrcode { background: #fff; padding: 12px; border-radius: 10px; }
+  .qr-block small { color: #83858c; font-size: 11.5px; }
+  .qr-download {
+    font-size: 12px;
+    font-weight: 600;
+    background: rgba(255,255,255,.08);
+    color: #fff;
+    padding: 9px 16px;
+    border-radius: 8px;
+    transition: background .2s ease;
+  }
+  .qr-download:hover { background: rgba(255,255,255,.16); }
+
+  /* ---------- FOOTER ---------- */
+  .site-footer { background: #050505; color: #8a8b91; padding: 46px 24px; text-align: center; }
+  .site-footer p { font-size: 13px; margin-bottom: 22px; }
+  .footer-socials { display: flex; justify-content: center; gap: 14px; }
+  .footer-socials a {
+    width: 38px; height: 38px;
+    border-radius: 9px;
+    background: rgba(255,255,255,.06);
     display: flex; align-items: center; justify-content: center;
-    height: 200px; border-radius: 12px 12px 0 0;
-    background: repeating-linear-gradient(45deg, #e5e7eb, #e5e7eb 10px, #f3f4f6 10px, #f3f4f6 20px);
-    color: #6b7280; font-weight: 500; font-size: 0.9rem; text-align: center; gap: 0.5rem;
+    transition: background .2s ease, color .2s ease;
   }
-  .dark .video-placeholder, .dark .image-placeholder {
-    background: repeating-linear-gradient(45deg, #1e293b, #1e293b 10px, #0f172a 10px, #0f172a 20px);
-    color: #94a3b8;
+  .footer-socials a:hover { background: var(--red); color: #fff; }
+
+  .to-top {
+    position: fixed;
+    right: 26px; bottom: 26px;
+    width: 46px; height: 46px;
+    border-radius: 50%;
+    background: var(--red);
+    color: #fff;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 14px 30px -10px rgba(235,10,30,.6);
+    opacity: 0; visibility: hidden;
+    transform: translateY(10px);
+    transition: opacity .3s ease, transform .3s ease, visibility .3s ease;
+    z-index: 400;
   }
+  .to-top.show { opacity: 1; visibility: visible; transform: translateY(0); }
+  .to-top:hover { background: var(--red-dark); }
 
-  /* ===== Mobile overlay menu ===== */
-  .mobile-menu { transition: clip-path 0.5s cubic-bezier(0.65,0,0.35,1); clip-path: circle(0% at 100% 0%); }
-  .mobile-menu.open { clip-path: circle(150% at 100% 0%); }
-
-  /* ===== Nav link underline ===== */
-  .nav-link { position: relative; }
-  .nav-link::after {
-    content: ''; position: absolute; left: 0; bottom: -4px; width: 0; height: 2px;
-    background: #EB0A1E; transition: width 0.3s ease;
-  }
-  .nav-link:hover::after { width: 100%; }
-
-  /* ===== Badge pulse ===== */
-  .badge-pulse { animation: badgePulse 2.4s ease-in-out infinite; }
-  @keyframes badgePulse { 0%,100% { box-shadow: 0 0 0 0 rgba(235,10,30,0.4);} 50% { box-shadow: 0 0 0 8px rgba(235,10,30,0);} }
-
-  /* ===== QR canvas container ===== */
-  #qrcode { display: inline-block; padding: 12px; background: #fff; border-radius: 12px; }
-
-  /* ===== Custom focus ===== */
-  a:focus-visible, button:focus-visible { outline: 3px solid #EB0A1E; outline-offset: 2px; }
-
-  /* ===== Scrollbar ===== */
-  ::-webkit-scrollbar { width: 10px; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
+  ::-webkit-scrollbar { width: 9px; }
   ::-webkit-scrollbar-track { background: transparent; }
-  ::-webkit-scrollbar-thumb { background: #EB0A1E; border-radius: 8px; }
+  ::-webkit-scrollbar-thumb { background: var(--red); border-radius: 8px; }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+  }
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width: 980px) {
+    .about-grid { grid-template-columns: 1fr; }
+    .skill-grid { grid-template-columns: repeat(2, 1fr); }
+    .cert-grid { grid-template-columns: repeat(2, 1fr); }
+    .portfolio-grid { grid-template-columns: repeat(2, 1fr); }
+    .contact-grid { grid-template-columns: repeat(2, 1fr); }
+    .cv-panel { grid-template-columns: 1fr; text-align: center; }
+    .qr-block { align-items: center; }
+  }
+
+  @media (max-width: 760px) {
+    .nav-links { display: none; }
+    .menu-toggle { display: flex; }
+    .section { padding: 80px 0; }
+    .hero-photo { width: 116px; height: 116px; }
+    .skill-grid, .cert-grid, .portfolio-grid, .contact-grid { grid-template-columns: 1fr; }
+    .cv-panel { padding: 34px 26px; }
+  }
 </style>
 </head>
 
-<body class="bg-white dark:bg-surface-dark text-text-light dark:text-text-dark font-body transition-colors duration-300">
+<body>
 
-<!-- ================= NAVBAR ================= -->
-<header class="fixed top-0 left-0 w-full z-50 bg-white/90 dark:bg-surface-dark/90 backdrop-blur-md shadow-sm transition-colors duration-300">
-  <nav class="max-w-7xl mx-auto px-5 sm:px-8 py-4 flex items-center justify-between" aria-label="Primary navigation">
-    <!-- UPDATE THIS: Logo / Name -->
-    <a href="#hero" class="font-heading font-extrabold text-xl tracking-tight flex items-center gap-2">
-      <i class="fa-solid fa-gear text-primary gear-spin" aria-hidden="true"></i>
-     Md Abadul<span class="text-primary">.</span>Haque
+<header class="site-header" id="siteHeader">
+  <div class="nav">
+    <a href="#hero" class="brand">
+      <i class="fa-solid fa-gear"></i>
+      Md Abadul<span>.</span>Haque
     </a>
 
-    <ul class="hidden lg:flex items-center gap-8 font-medium text-sm uppercase tracking-wide">
-      <li><a href="#about" class="nav-link hover:text-primary transition-colors">About</a></li>
-      <li><a href="#education" class="nav-link hover:text-primary transition-colors">Education</a></li>
-      <li><a href="#skills" class="nav-link hover:text-primary transition-colors">Skills</a></li>
-      <li><a href="#projects" class="nav-link hover:text-primary transition-colors">Projects</a></li>
-      <li><a href="#contact" class="nav-link hover:text-primary transition-colors">Contact</a></li>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
     </ul>
 
-    <div class="flex items-center gap-3">
-      <button id="darkModeToggle" aria-label="Toggle dark mode" class="w-10 h-10 rounded-lg bg-accent dark:bg-surface-dark-2 flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
-        <i class="fa-solid fa-moon dark:hidden" aria-hidden="true"></i>
-        <i class="fa-solid fa-sun hidden dark:inline" aria-hidden="true"></i>
-      </button>
-      <button id="hamburgerBtn" aria-label="Open menu" aria-expanded="false" class="lg:hidden w-10 h-10 rounded-lg bg-accent dark:bg-surface-dark-2 flex items-center justify-center">
-        <i class="fa-solid fa-bars" aria-hidden="true"></i>
-      </button>
-    </div>
-  </nav>
-
-  <!-- Mobile full-screen overlay menu -->
-  <div id="mobileMenu" class="mobile-menu fixed inset-0 bg-secondary text-white flex flex-col items-center justify-center gap-8 text-2xl font-heading font-semibold lg:hidden">
-    <button id="closeMenuBtn" aria-label="Close menu" class="absolute top-5 right-6 w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center">
-      <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+      <i class="fa-solid fa-bars"></i>
     </button>
-    <a href="#about" class="mobile-link hover:text-primary transition-colors">About</a>
-    <a href="#education" class="mobile-link hover:text-primary transition-colors">Education</a>
-    <a href="#skills" class="mobile-link hover:text-primary transition-colors">Skills</a>
-    <a href="#projects" class="mobile-link hover:text-primary transition-colors">Projects</a>
-    <a href="#contact" class="mobile-link hover:text-primary transition-colors">Contact</a>
   </div>
 </header>
 
-<!-- ================= SECTION 1: HERO ================= -->
-<section id="hero" class="hero-bg min-h-screen flex flex-col items-center justify-center text-center text-white px-5 pt-24 relative">
-  <!-- UPDATE THIS: Badge text -->
-  <span class="badge-pulse inline-flex items-center gap-2 bg-primary/90 text-white text-xs sm:text-sm font-semibold px-4 py-2 rounded-full mb-6 uppercase tracking-wide">
-    🌍 Open to Global Opportunities
-  </span>
+<div class="mobile-nav" id="mobileNav">
+  <button class="mobile-close" id="menuClose" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+  <a href="#about" class="mobile-link">About</a>
+  <a href="#education" class="mobile-link">Education</a>
+  <a href="#skills" class="mobile-link">Skills</a>
+  <a href="#projects" class="mobile-link">Projects</a>
+  <a href="#contact" class="mobile-link">Contact</a>
+</div>
 
-  <!-- Profile photo -->
-  <img src="mypic.png" alt="My photo" class="profile-circle">
+<section id="hero" class="hero">
+  <span class="hero-badge">🌍 Open to Global Opportunities</span>
 
-  <!-- UPDATE THIS: Full name -->
-  <h1 class="font-heading font-black text-4xl sm:text-6xl lg:text-7xl mb-3 leading-tight">
-    Md Abadul Haque
-  </h1>
-  <h2 class="font-heading font-semibold text-lg sm:text-2xl lg:text-3xl text-gray-200 mb-5 max-w-3xl">
-    Toyota TEAM 21 Trained Automotive Technician
-  </h2>
-  <p class="text-sm sm:text-base text-gray-300 max-w-2xl mb-10 leading-relaxed">
-    TESDA NC II Certified &nbsp;|&nbsp; TMP Tech Batch 25 &nbsp;|&nbsp; 640 Hours Dealership OJT
-  </p>
+  <img src="mypic.png" alt="Md Abadul Haque" class="hero-photo">
 
-  <div class="flex flex-wrap items-center justify-center gap-4">
-    <!-- UPDATE THIS: CV file path -->
-    <a href="./cv.pdf" download class="bg-primary hover:bg-primary-dark text-white font-semibold px-6 py-3 rounded-lg flex items-center gap-2 transition-colors shadow-lg shadow-primary/30">
-      <i class="fa-solid fa-download" aria-hidden="true"></i> Download CV
-    </a>
-    <a href="#contact" class="bg-white text-secondary hover:bg-accent font-semibold px-6 py-3 rounded-lg flex items-center gap-2 transition-colors">
-      <i class="fa-solid fa-envelope" aria-hidden="true"></i> Contact Me
-    </a>
-    <!-- UPDATE THIS: WhatsApp number (country code + number, no + or spaces) -->
-    <a href="https://wa.me/01400268648" target="_blank" rel="noopener noreferrer" class="bg-[#25D366] hover:brightness-90 text-white font-semibold px-6 py-3 rounded-lg flex items-center gap-2 transition-all">
-      <i class="fa-brands fa-whatsapp text-lg" aria-hidden="true"></i> WhatsApp
-    </a>
+  <h1>Md Abadul Haque</h1>
+  <h2>Toyota TEAM 21 Trained Automotive Technician</h2>
+  <p class="hero-tagline">TESDA NC II Certified &nbsp;|&nbsp; TMP Tech Batch 25 &nbsp;|&nbsp; 640 Hours Dealership OJT</p>
+
+  <div class="hero-actions">
+    <a href="./cv.pdf" download class="btn btn-primary"><i class="fa-solid fa-download"></i> Download CV</a>
+    <a href="#contact" class="btn btn-light"><i class="fa-solid fa-envelope"></i> Contact Me</a>
+    <a href="https://wa.me/01400268648" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
   </div>
 
-  <a href="#about" aria-label="Scroll to About section" class="scroll-indicator absolute bottom-8 text-white/70 text-2xl">
-    <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
-  </a>
+  <a href="#about" class="scroll-cue" aria-label="Scroll to About section"><i class="fa-solid fa-chevron-down"></i></a>
 </section>
 
-<!-- ================= SECTION 2: ABOUT ================= -->
-<section id="about" class="py-24 px-5 sm:px-8 max-w-7xl mx-auto">
-  <div class="reveal">
-    <p class="text-primary font-semibold uppercase tracking-widest text-sm mb-3">About Me</p>
-    <h2 class="heading-accent font-heading font-extrabold text-3xl sm:text-4xl mb-12">Driven by Gears, Guided by Growth</h2>
-  </div>
+<section id="about" class="section">
+  <div class="wrap">
+    <p class="eyebrow reveal">About Me</p>
+    <h2 class="heading reveal">Driven by Gears, Guided by Growth</h2>
 
-  <div class="grid lg:grid-cols-5 gap-12 items-start">
-    <div class="lg:col-span-3 space-y-5 reveal text-gray-700 dark:text-gray-300 leading-relaxed">
-      <p>
-        My path into the workshop wasn't a straight line. I started in business, moved into digital marketing in Malaysia,
-        and along the way discovered that what I really wanted was to work with my hands on something tangible. That
-        detour turned out to be an advantage: I bring a business mindset and customer-facing instincts into a trade most
-        people only approach from one direction.
-      </p>
-      <p>
-        Today I'm in my second year of the Toyota General Job Course at Toyota Motor Philippines School of Technology
-        (TMP Tech), Batch 25. The program follows the Toyota TEAM 21 framework, layered with TESDA's National
-        Certificate levels I through IV and aligned to the Australian Qualifications Framework — a curriculum built to
-        meet Toyota's global service standard, not just a local one.
-      </p>
-      <p>
-        What sets me apart is that I understand both sides of the service bay: the technician diagnosing the fault, and
-        the customer who needs it explained in plain language. My goal is straightforward — to grow into a Toyota
-        Master Technician working anywhere in the world that Toyota vehicles are on the road.
-      </p>
-    </div>
+    <div class="about-grid">
+      <div class="about-copy reveal">
+        <p>My path into the workshop wasn't a straight line. I started in business, moved into digital marketing in Malaysia, and along the way discovered that what I really wanted was to work with my hands on something tangible. That detour turned out to be an advantage: I bring a business mindset and customer-facing instincts into a trade most people only approach from one direction.</p>
+        <p>Today I'm in my second year of the Toyota General Job Course at Toyota Motor Philippines School of Technology (TMP Tech), Batch 25. The program follows the Toyota TEAM 21 framework, layered with TESDA's National Certificate levels I through IV and aligned to the Australian Qualifications Framework — a curriculum built to meet Toyota's global service standard, not just a local one.</p>
+        <p>What sets me apart is that I understand both sides of the service bay: the technician diagnosing the fault, and the customer who needs it explained in plain language. My goal is straightforward — to grow into a Toyota Master Technician working anywhere in the world that Toyota vehicles are on the road.</p>
+      </div>
 
-    <div class="lg:col-span-2 grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-1 gap-5 reveal">
-      <div class="stat-card bg-accent dark:bg-surface-dark-2 rounded-xl p-6 text-center lg:text-left lg:flex lg:items-center lg:gap-4">
-        <i class="fa-solid fa-clock text-primary text-3xl mb-3 lg:mb-0" aria-hidden="true"></i>
-        <div>
-          <p class="font-heading font-extrabold text-2xl">640+ Hours</p>
-          <p class="text-sm text-gray-600 dark:text-gray-400">Dealership OJT Experience</p>
+      <div class="stat-stack reveal">
+        <div class="stat-card">
+          <i class="fa-solid fa-clock"></i>
+          <div><strong>640+ Hours</strong><span>Dealership OJT Experience</span></div>
         </div>
-      </div>
-      <div class="stat-card bg-accent dark:bg-surface-dark-2 rounded-xl p-6 text-center lg:text-left lg:flex lg:items-center lg:gap-4">
-        <i class="fa-solid fa-earth-asia text-primary text-3xl mb-3 lg:mb-0" aria-hidden="true"></i>
-        <div>
-          <p class="font-heading font-extrabold text-2xl">4 Countries</p>
-          <p class="text-sm text-gray-600 dark:text-gray-400">BD, MY, PH, Global Mindset</p>
+        <div class="stat-card">
+          <i class="fa-solid fa-earth-asia"></i>
+          <div><strong>4 Countries</strong><span>BD, MY, PH, Global Mindset</span></div>
         </div>
-      </div>
-      <div class="stat-card bg-accent dark:bg-surface-dark-2 rounded-xl p-6 text-center lg:text-left lg:flex lg:items-center lg:gap-4">
-        <i class="fa-solid fa-gears text-primary text-3xl mb-3 lg:mb-0" aria-hidden="true"></i>
-        <div>
-          <p class="font-heading font-extrabold text-2xl">TEAM 21</p>
-          <p class="text-sm text-gray-600 dark:text-gray-400">Toyota Global Standard</p>
+        <div class="stat-card">
+          <i class="fa-solid fa-gears"></i>
+          <div><strong>TEAM 21</strong><span>Toyota Global Standard</span></div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ================= SECTION 3: EDUCATION & TRAINING ================= -->
-<section id="education" class="py-24 px-5 sm:px-8 bg-accent dark:bg-surface-dark-2/40">
-  <div class="max-w-5xl mx-auto">
-    <div class="reveal">
-      <p class="text-primary font-semibold uppercase tracking-widest text-sm mb-3">Education & Training</p>
-      <h2 class="heading-accent font-heading font-extrabold text-3xl sm:text-4xl mb-16">A Timeline Built on Toyota's Global Standard</h2>
-    </div>
+<section id="education" class="section section--muted">
+  <div class="wrap">
+    <p class="eyebrow reveal">Education & Training</p>
+    <h2 class="heading heading--center reveal">A Timeline Built on Toyota's Global Standard</h2>
 
-    <ol class="relative border-l-2 border-primary/30 pl-8 space-y-12">
-      <li class="reveal relative">
-        <span class="absolute -left-[2.65rem] top-1 w-5 h-5 rounded-full bg-primary border-4 border-white dark:border-surface-dark"></span>
-        <article class="timeline-card bg-white dark:bg-surface-dark rounded-xl p-6 sm:p-8 shadow-sm">
-          <p class="text-xs font-semibold text-primary uppercase tracking-wide mb-1">2024 – 2026</p>
-          <h3 class="font-heading font-bold text-xl mb-1">Toyota Motor Philippines School of Technology — TMP Tech</h3>
-          <p class="text-sm text-gray-500 dark:text-gray-400 mb-4">2-Year Toyota General Job Course · Batch 25</p>
-          <ul class="space-y-2 text-sm text-gray-700 dark:text-gray-300">
-            <li><i class="fa-solid fa-id-card text-primary mr-2" aria-hidden="true"></i>TESDA Reg: NC I [2015-04031099], NC II [2015-04032100]</li>
-            <li><i class="fa-solid fa-certificate text-primary mr-2" aria-hidden="true"></i>Toyota TEAM 21 + AQF Aligned Curriculum</li>
-            <li><i class="fa-solid fa-industry text-primary mr-2" aria-hidden="true"></i>State-of-the-Art Facilities, Fast-Track Curriculum</li>
+    <ol class="timeline">
+      <li class="timeline-item reveal">
+        <div class="timeline-card">
+          <p class="timeline-date">2024 – 2026</p>
+          <h3>Toyota Motor Philippines School of Technology — TMP Tech</h3>
+          <p class="timeline-sub">2-Year Toyota General Job Course · Batch 25</p>
+          <ul>
+            <li><i class="fa-solid fa-id-card"></i> TESDA Reg: NC I [2015-04031099], NC II [2015-04032100]</li>
+            <li><i class="fa-solid fa-certificate"></i> Toyota TEAM 21 + AQF Aligned Curriculum</li>
+            <li><i class="fa-solid fa-industry"></i> State-of-the-Art Facilities, Fast-Track Curriculum</li>
           </ul>
-        </article>
+        </div>
       </li>
 
-      <li class="reveal relative">
-        <span class="absolute -left-[2.65rem] top-1 w-5 h-5 rounded-full bg-primary border-4 border-white dark:border-surface-dark"></span>
-        <article class="timeline-card bg-white dark:bg-surface-dark rounded-xl p-6 sm:p-8 shadow-sm">
-          <p class="text-xs font-semibold text-primary uppercase tracking-wide mb-1">2024 – 2025 · 1 Year Completed</p>
-          <h3 class="font-heading font-bold text-xl mb-1">Nilai University, Malaysia</h3>
-          <p class="text-sm text-gray-500 dark:text-gray-400 mb-4">BBA in Digital Marketing</p>
-          <p class="text-sm text-gray-700 dark:text-gray-300">
-            <i class="fa-solid fa-globe text-primary mr-2" aria-hidden="true"></i>International Business Exposure
-          </p>
-        </article>
+      <li class="timeline-item reveal">
+        <div class="timeline-card">
+          <p class="timeline-date">2024 – 2025 · 1 Year Completed</p>
+          <h3>Nilai University, Malaysia</h3>
+          <p class="timeline-sub">BBA in Digital Marketing</p>
+          <ul><li><i class="fa-solid fa-globe"></i> International Business Exposure</li></ul>
+        </div>
       </li>
 
-      <li class="reveal relative">
-        <span class="absolute -left-[2.65rem] top-1 w-5 h-5 rounded-full bg-primary border-4 border-white dark:border-surface-dark"></span>
-        <article class="timeline-card bg-white dark:bg-surface-dark rounded-xl p-6 sm:p-8 shadow-sm">
-          <p class="text-xs font-semibold text-primary uppercase tracking-wide mb-1">2023</p>
-          <h3 class="font-heading font-bold text-xl mb-1">HSC, Business Studies</h3>
-          <p class="text-sm text-gray-500 dark:text-gray-400">Bangladesh</p>
-        </article>
+      <li class="timeline-item reveal">
+        <div class="timeline-card">
+          <p class="timeline-date">2023</p>
+          <h3>HSC, Business Studies</h3>
+          <p class="timeline-sub">Bangladesh</p>
+        </div>
       </li>
     </ol>
   </div>
 </section>
 
-<!-- ================= SECTION 4: SKILLS & CERTIFICATIONS ================= -->
-<section id="skills" class="py-24 px-5 sm:px-8 max-w-7xl mx-auto">
-  <div class="reveal">
-    <p class="text-primary font-semibold uppercase tracking-widest text-sm mb-3">Skills & Certifications</p>
-    <h2 class="heading-accent font-heading font-extrabold text-3xl sm:text-4xl mb-14">Trained to a Toyota Global Standard</h2>
-  </div>
+<section id="skills" class="section">
+  <div class="wrap">
+    <p class="eyebrow reveal">Skills & Certifications</p>
+    <h2 class="heading reveal">Trained to a Toyota Global Standard</h2>
 
-  <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
-    <div class="skill-card reveal bg-white dark:bg-surface-dark-2 border border-gray-100 dark:border-white/5 rounded-xl p-6 shadow-sm">
-      <i class="fa-solid fa-engine text-primary text-2xl mb-4" aria-hidden="true"></i>
-      <h3 class="font-heading font-bold mb-3">Engine Systems</h3>
-      <ul class="text-sm text-gray-600 dark:text-gray-400 space-y-1.5">
-        <li>Gas / Diesel Overhaul</li>
-        <li>Engine Mechanical</li>
-        <li>HEV Introduction</li>
-      </ul>
+    <div class="skill-grid">
+      <div class="skill-card reveal">
+        <i class="fa-solid fa-gauge-high"></i>
+        <h3>Engine Systems</h3>
+        <ul><li>Gas / Diesel Overhaul</li><li>Engine Mechanical</li><li>HEV Introduction</li></ul>
+      </div>
+      <div class="skill-card reveal">
+        <i class="fa-solid fa-car-side"></i>
+        <h3>Chassis & Drivetrain</h3>
+        <ul><li>Steering & Suspension</li><li>Brake Systems</li><li>M/T & A/T Repair</li></ul>
+      </div>
+      <div class="skill-card reveal">
+        <i class="fa-solid fa-microchip"></i>
+        <h3>Diagnostics & Electrical</h3>
+        <ul><li>Techstream / GTS</li><li>OBD-II Diagnostics</li><li>Body Electrical</li></ul>
+      </div>
+      <div class="skill-card reveal">
+        <i class="fa-solid fa-award"></i>
+        <h3>The Toyota Way</h3>
+        <ul><li>PMS / PMI</li><li>5S & Kaizen</li><li>Safety, Customer-First</li></ul>
+      </div>
     </div>
-    <div class="skill-card reveal bg-white dark:bg-surface-dark-2 border border-gray-100 dark:border-white/5 rounded-xl p-6 shadow-sm">
-      <i class="fa-solid fa-car-side text-primary text-2xl mb-4" aria-hidden="true"></i>
-      <h3 class="font-heading font-bold mb-3">Chassis & Drivetrain</h3>
-      <ul class="text-sm text-gray-600 dark:text-gray-400 space-y-1.5">
-        <li>Steering & Suspension</li>
-        <li>Brake Systems</li>
-        <li>M/T & A/T Repair</li>
-      </ul>
-    </div>
-    <div class="skill-card reveal bg-white dark:bg-surface-dark-2 border border-gray-100 dark:border-white/5 rounded-xl p-6 shadow-sm">
-      <i class="fa-solid fa-microchip text-primary text-2xl mb-4" aria-hidden="true"></i>
-      <h3 class="font-heading font-bold mb-3">Diagnostics & Electrical</h3>
-      <ul class="text-sm text-gray-600 dark:text-gray-400 space-y-1.5">
-        <li>Techstream / GTS</li>
-        <li>OBD-II Diagnostics</li>
-        <li>Body Electrical</li>
-      </ul>
-    </div>
-    <div class="skill-card reveal bg-white dark:bg-surface-dark-2 border border-gray-100 dark:border-white/5 rounded-xl p-6 shadow-sm">
-      <i class="fa-solid fa-award text-primary text-2xl mb-4" aria-hidden="true"></i>
-      <h3 class="font-heading font-bold mb-3">The Toyota Way</h3>
-      <ul class="text-sm text-gray-600 dark:text-gray-400 space-y-1.5">
-        <li>PMS / PMI</li>
-        <li>5S & Kaizen</li>
-        <li>Safety, Customer-First</li>
-      </ul>
-    </div>
-  </div>
 
-  <div class="reveal grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-14">
-    <div class="flex items-center gap-3 bg-accent dark:bg-surface-dark-2 rounded-lg px-4 py-3">
-      <i class="fa-solid fa-circle-check text-primary" aria-hidden="true"></i>
-      <span class="text-sm font-medium">NC I — TESDA 2024</span>
+    <div class="cert-grid reveal">
+      <div class="cert-chip"><i class="fa-solid fa-circle-check"></i> NC I — TESDA 2024</div>
+      <div class="cert-chip"><i class="fa-solid fa-circle-check"></i> NC II — In Progress 2025</div>
+      <div class="cert-chip"><i class="fa-solid fa-circle-check"></i> TEAM 21 Pro-Technician</div>
+      <div class="cert-chip"><i class="fa-solid fa-circle-check"></i> Toyota 5S & Safety</div>
+      <div class="cert-chip"><i class="fa-solid fa-circle-check"></i> OJT 640 Hours — Certificate to be added 2026</div>
     </div>
-    <div class="flex items-center gap-3 bg-accent dark:bg-surface-dark-2 rounded-lg px-4 py-3">
-      <i class="fa-solid fa-circle-check text-primary" aria-hidden="true"></i>
-      <span class="text-sm font-medium">NC II — In Progress 2025</span>
-    </div>
-    <div class="flex items-center gap-3 bg-accent dark:bg-surface-dark-2 rounded-lg px-4 py-3">
-      <i class="fa-solid fa-circle-check text-primary" aria-hidden="true"></i>
-      <span class="text-sm font-medium">TEAM 21 Pro-Technician</span>
-    </div>
-    <div class="flex items-center gap-3 bg-accent dark:bg-surface-dark-2 rounded-lg px-4 py-3">
-      <i class="fa-solid fa-circle-check text-primary" aria-hidden="true"></i>
-      <span class="text-sm font-medium">Toyota 5S & Safety</span>
-    </div>
-    <!-- UPDATE THIS: attach certificate once OJT hours are finalized -->
-    <div class="flex items-center gap-3 bg-accent dark:bg-surface-dark-2 rounded-lg px-4 py-3">
-      <i class="fa-solid fa-circle-check text-primary" aria-hidden="true"></i>
-      <span class="text-sm font-medium">OJT 640 Hours — Certificate to be added 2026</span>
-    </div>
-  </div>
 
-  <div class="reveal">
-    <h3 class="font-heading font-bold text-lg mb-4">Digital & Business Skills</h3>
-    <div class="flex flex-wrap gap-3">
-      <span class="bg-secondary text-white text-xs font-medium px-4 py-2 rounded-full">MS Excel</span>
-      <span class="bg-secondary text-white text-xs font-medium px-4 py-2 rounded-full">PowerPoint</span>
-      <span class="bg-secondary text-white text-xs font-medium px-4 py-2 rounded-full">CRM</span>
-      <span class="bg-secondary text-white text-xs font-medium px-4 py-2 rounded-full">Technical Reporting</span>
-      <span class="bg-secondary text-white text-xs font-medium px-4 py-2 rounded-full">B2B Sales</span>
-      <span class="bg-secondary text-white text-xs font-medium px-4 py-2 rounded-full">Customer Service</span>
-    </div>
-  </div>
-</section>
-
-<!-- ================= SECTION 5: PROJECT GALLERY ================= -->
-<section id="projects" class="py-24 px-5 sm:px-8 bg-accent dark:bg-surface-dark-2/40">
-  <div class="max-w-7xl mx-auto">
     <div class="reveal">
-      <p class="text-primary font-semibold uppercase tracking-widest text-sm mb-3">Work Portfolio</p>
-      <h2 class="heading-accent font-heading font-extrabold text-3xl sm:text-4xl mb-2">Hands-On Experience</h2>
-      <p class="text-gray-600 dark:text-gray-400 mb-14">Real work from TMP Tech & Toyota Dealership</p>
-    </div>
-
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7">
-
-      <article class="project-card reveal bg-white dark:bg-surface-dark rounded-xl overflow-hidden shadow-sm">
-        <!-- UPDATE THIS: Replace with YouTube embed, e.g. <iframe src="https://www.youtube.com/embed/VIDEO_ID" loading="lazy" class="w-full h-[200px]" allowfullscreen></iframe> -->
-        <div class="video-placeholder"><i class="fa-solid fa-circle-play text-2xl" aria-hidden="true"></i><span>Video Coming Soon</span></div>
-        <div class="p-5">
-          <h3 class="font-heading font-bold mb-1">Engine Valve Clearance — Toyota Vios</h3>
-          <p class="text-sm text-gray-600 dark:text-gray-400">Tools: Feeler Gauge · Standard: TEAM 21</p>
-        </div>
-      </article>
-
-      <article class="project-card reveal bg-white dark:bg-surface-dark rounded-xl overflow-hidden shadow-sm">
-        <!-- UPDATE THIS: Replace with YouTube embed -->
-        <div class="video-placeholder"><i class="fa-solid fa-circle-play text-2xl" aria-hidden="true"></i><span>Video Coming Soon</span></div>
-        <div class="p-5">
-          <h3 class="font-heading font-bold mb-1">10,000KM PMS</h3>
-          <p class="text-sm text-gray-600 dark:text-gray-400">Oil, Filters, Brakes · Standard: Toyota Checklist</p>
-        </div>
-      </article>
-
-      <article class="project-card reveal bg-white dark:bg-surface-dark rounded-xl overflow-hidden shadow-sm">
-        <!-- UPDATE THIS: Replace with YouTube embed -->
-        <div class="video-placeholder"><i class="fa-solid fa-circle-play text-2xl" aria-hidden="true"></i><span>Video Coming Soon</span></div>
-        <div class="p-5">
-          <h3 class="font-heading font-bold mb-1">Techstream Diagnostic</h3>
-          <p class="text-sm text-gray-600 dark:text-gray-400">Check Engine Light · Tool: Techstream · Result: DTC Resolved</p>
-        </div>
-      </article>
-
-      <article class="project-card reveal bg-white dark:bg-surface-dark rounded-xl overflow-hidden shadow-sm">
-        <!-- UPDATE THIS: Replace with YouTube embed -->
-        <div class="video-placeholder"><i class="fa-solid fa-circle-play text-2xl" aria-hidden="true"></i><span>Video Coming Soon</span></div>
-        <div class="p-5">
-          <h3 class="font-heading font-bold mb-1">A/T Service — Toyota Innova</h3>
-          <p class="text-sm text-gray-600 dark:text-gray-400">ATF & Filter Change · Standard: A/T Procedure</p>
-        </div>
-      </article>
-
-      <article class="project-card reveal bg-white dark:bg-surface-dark rounded-xl overflow-hidden shadow-sm">
-        <!-- UPDATE THIS: Replace with image, e.g. <img src="./images/5s.jpg" loading="lazy" alt="5S bay organization before and after" class="w-full h-[200px] object-cover"> -->
-        <div class="image-placeholder"><i class="fa-solid fa-image text-2xl" aria-hidden="true"></i><span>Image Coming Soon</span></div>
-        <div class="p-5">
-          <h3 class="font-heading font-bold mb-1">5S Implementation</h3>
-          <p class="text-sm text-gray-600 dark:text-gray-400">Before/After Bay Organization · Impact: Efficiency & Safety</p>
-        </div>
-      </article>
-
-      <article class="project-card reveal bg-white dark:bg-surface-dark rounded-xl overflow-hidden shadow-sm">
-        <!-- UPDATE THIS: Replace with image -->
-        <div class="image-placeholder"><i class="fa-solid fa-image text-2xl" aria-hidden="true"></i><span>Image Coming Soon</span></div>
-        <div class="p-5">
-          <h3 class="font-heading font-bold mb-1">Customer Service</h3>
-          <p class="text-sm text-gray-600 dark:text-gray-400">Technical Explanation · Background: 1 Year Sales, Malaysia</p>
-        </div>
-      </article>
-
+      <h3 style="font-size:17px; font-weight:700; margin-bottom:16px;">Digital & Business Skills</h3>
+      <div class="tag-row">
+        <span class="tag">MS Excel</span>
+        <span class="tag">PowerPoint</span>
+        <span class="tag">CRM</span>
+        <span class="tag">Technical Reporting</span>
+        <span class="tag">B2B Sales</span>
+        <span class="tag">Customer Service</span>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ================= SECTION 6: CONTACT & GLOBAL OPPORTUNITY ================= -->
-<section id="contact" class="py-24 px-5 sm:px-8 max-w-7xl mx-auto">
-  <div class="text-center reveal mb-14">
-    <p class="text-primary font-semibold uppercase tracking-widest text-sm mb-3">Get In Touch</p>
-    <h2 class="font-heading font-extrabold text-3xl sm:text-4xl mb-5">Ready for Global Opportunities</h2>
-    <p class="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto leading-relaxed">
-      Trained under Toyota Global Standards and prepared to contribute worldwide. Open to opportunities in the UAE,
-      Saudi Arabia, Malaysia, Qatar, or any country offering room for professional growth.
-    </p>
-  </div>
+<section id="projects" class="section section--muted">
+  <div class="wrap">
+    <p class="eyebrow reveal">Work Portfolio</p>
+    <h2 class="heading reveal">Hands-On Experience</h2>
+    <p class="reveal" style="color:var(--muted); font-size:14px; margin-top:-30px; margin-bottom:46px;">Real work from TMP Tech & Toyota Dealership</p>
 
-  <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-16">
-    <!-- UPDATE THIS: Email address -->
-    <a href="mailto:mdabadulhaque4886@gmail.com" class="contact-card bg-accent dark:bg-surface-dark-2 rounded-xl p-6 text-center reveal">
-      <i class="fa-solid fa-envelope text-primary text-2xl mb-3" aria-hidden="true"></i>
-      <p class="font-semibold text-sm mb-1">Email</p>
-      <p class="text-xs text-gray-600 dark:text-gray-400 break-words">mdabadulhaque4886@gmail.com</p>
-    </a>
-    <!-- UPDATE THIS: WhatsApp number -->
-    <a href="https://wa.me/01400268648" target="_blank" rel="noopener noreferrer" class="contact-card bg-accent dark:bg-surface-dark-2 rounded-xl p-6 text-center reveal">
-      <i class="fa-brands fa-whatsapp text-primary text-2xl mb-3" aria-hidden="true"></i>
-      <p class="font-semibold text-sm mb-1">WhatsApp</p>
-      <p class="text-xs text-gray-600 dark:text-gray-400">+8801400268648</p>
-    </a>
-    <!-- UPDATE THIS: LinkedIn URL -->
-    <a href="https://linkedin.com/in/md-abadul-haque-automotive" target="_blank" rel="noopener noreferrer" class="contact-card bg-accent dark:bg-surface-dark-2 rounded-xl p-6 text-center reveal">
-      <i class="fa-brands fa-linkedin text-primary text-2xl mb-3" aria-hidden="true"></i>
-      <p class="font-semibold text-sm mb-1">LinkedIn</p>
-      <p class="text-xs text-gray-600 dark:text-gray-400">/in/mdabadulhaque</p>
-    </a>
-    <div class="contact-card bg-accent dark:bg-surface-dark-2 rounded-xl p-6 text-center reveal">
-      <i class="fa-solid fa-location-dot text-primary text-2xl mb-3" aria-hidden="true"></i>
-      <p class="font-semibold text-sm mb-1">Location</p>
-      <p class="text-xs text-gray-600 dark:text-gray-400">Laguna, Philippines</p>
+    <div class="portfolio-grid">
+      <article class="portfolio-card reveal">
+        <div class="portfolio-media"><i class="fa-solid fa-circle-play"></i><span>Video Coming Soon</span></div>
+        <div class="portfolio-body"><h3>Engine Valve Clearance — Toyota Vios</h3><p>Tools: Feeler Gauge · Standard: TEAM 21</p></div>
+      </article>
+      <article class="portfolio-card reveal">
+        <div class="portfolio-media"><i class="fa-solid fa-circle-play"></i><span>Video Coming Soon</span></div>
+        <div class="portfolio-body"><h3>10,000KM PMS</h3><p>Oil, Filters, Brakes · Standard: Toyota Checklist</p></div>
+      </article>
+      <article class="portfolio-card reveal">
+        <div class="portfolio-media"><i class="fa-solid fa-circle-play"></i><span>Video Coming Soon</span></div>
+        <div class="portfolio-body"><h3>Techstream Diagnostic</h3><p>Check Engine Light · Tool: Techstream · Result: DTC Resolved</p></div>
+      </article>
+      <article class="portfolio-card reveal">
+        <div class="portfolio-media"><i class="fa-solid fa-circle-play"></i><span>Video Coming Soon</span></div>
+        <div class="portfolio-body"><h3>A/T Service — Toyota Innova</h3><p>ATF & Filter Change · Standard: A/T Procedure</p></div>
+      </article>
+      <article class="portfolio-card reveal">
+        <div class="portfolio-media"><i class="fa-solid fa-image"></i><span>Image Coming Soon</span></div>
+        <div class="portfolio-body"><h3>5S Implementation</h3><p>Before/After Bay Organization · Impact: Efficiency & Safety</p></div>
+      </article>
+      <article class="portfolio-card reveal">
+        <div class="portfolio-media"><i class="fa-solid fa-image"></i><span>Image Coming Soon</span></div>
+        <div class="portfolio-body"><h3>Customer Service</h3><p>Technical Explanation · Background: 1 Year Sales, Malaysia</p></div>
+      </article>
     </div>
   </div>
+</section>
 
-  <div class="grid lg:grid-cols-2 gap-10 items-center bg-secondary text-white rounded-xl p-8 sm:p-12 reveal">
-    <div class="text-center lg:text-left">
-      <h3 class="font-heading font-bold text-2xl mb-3">Download My Professional CV</h3>
-      <p class="text-gray-300 text-sm mb-6">Full work history, certifications, and references — ready for recruiters and HR teams.</p>
-      <!-- UPDATE THIS: CV file path -->
-      <a href="./cv.pdf" download class="inline-flex items-center gap-2 bg-primary hover:bg-primary-dark px-6 py-3 rounded-lg font-semibold transition-colors">
-        <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i> Download CV (PDF)
+<section id="contact" class="section">
+  <div class="wrap">
+    <div class="contact-intro">
+      <p class="eyebrow reveal">Get In Touch</p>
+      <h2 class="heading heading--center reveal" style="margin-bottom:0;">Ready for Global Opportunities</h2>
+      <p class="reveal">Trained under Toyota Global Standards and prepared to contribute worldwide. Open to opportunities in the UAE, Saudi Arabia, Malaysia, Qatar, or any country offering room for professional growth.</p>
+    </div>
+
+    <div class="contact-grid">
+      <a href="mailto:mdabadulhaque4886@gmail.com" class="contact-card reveal">
+        <i class="fa-solid fa-envelope"></i>
+        <strong>Email</strong>
+        <span>mdabadulhaque4886@gmail.com</span>
       </a>
+      <a href="https://wa.me/01400268648" target="_blank" rel="noopener noreferrer" class="contact-card reveal">
+        <i class="fa-brands fa-whatsapp"></i>
+        <strong>WhatsApp</strong>
+        <span>+8801400268648</span>
+      </a>
+      <a href="https://linkedin.com/in/md-abadul-haque-automotive" target="_blank" rel="noopener noreferrer" class="contact-card reveal">
+        <i class="fa-brands fa-linkedin"></i>
+        <strong>LinkedIn</strong>
+        <span>/in/mdabadulhaque</span>
+      </a>
+      <div class="contact-card reveal">
+        <i class="fa-solid fa-location-dot"></i>
+        <strong>Location</strong>
+        <span>Laguna, Philippines</span>
+      </div>
     </div>
 
-    <div class="flex flex-col items-center gap-3">
-      <h4 class="font-heading font-semibold text-sm uppercase tracking-wide text-gray-300">Scan for Digital CV</h4>
-      <div id="qrcode" aria-label="QR code linking to this portfolio"></div>
-      <p class="text-xs text-gray-400 text-center">Add this QR to your printed CV</p>
-      <button id="downloadQrBtn" class="text-xs font-semibold bg-white/10 hover:bg-white/20 px-4 py-2 rounded-lg transition-colors">
-        <i class="fa-solid fa-download mr-1" aria-hidden="true"></i> Download QR
-      </button>
+    <div class="cv-panel reveal">
+      <div>
+        <h3>Download My Professional CV</h3>
+        <p>Full work history, certifications, and references — ready for recruiters and HR teams.</p>
+        <a href="./cv.pdf" download class="btn btn-primary"><i class="fa-solid fa-file-arrow-down"></i> Download CV (PDF)</a>
+      </div>
+      <div class="qr-block">
+        <h4>Scan for Digital CV</h4>
+        <div id="qrcode" aria-label="QR code linking to this portfolio"></div>
+        <small>Add this QR to your printed CV</small>
+        <button id="qrDownload" class="qr-download"><i class="fa-solid fa-download"></i> Download QR</button>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ================= SECTION 7: FOOTER ================= -->
-<footer class="bg-black text-gray-400 py-10 px-5 sm:px-8 text-center">
-  <p class="text-sm mb-4">© 2026 Md Abadul Haque · Toyota TEAM 21 Certified · Ready for the World's Workshops</p>
-  <div class="flex items-center justify-center gap-5 mb-6">
-    <a href="https://linkedin.com/in/md-abadul-haque-automotive" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="w-9 h-9 rounded-lg bg-white/5 hover:bg-primary hover:text-white flex items-center justify-center transition-colors">
-      <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
-    </a>
-    <a href="mailto:mdabadulhaque4886@gmail.com" aria-label="Email" class="w-9 h-9 rounded-lg bg-white/5 hover:bg-primary hover:text-white flex items-center justify-center transition-colors">
-      <i class="fa-solid fa-envelope" aria-hidden="true"></i>
-    </a>
+<footer class="site-footer">
+  <p>© 2026 Md Abadul Haque · Toyota TEAM 21 Certified · Ready for the World's Workshops</p>
+  <div class="footer-socials">
+    <a href="https://linkedin.com/in/md-abadul-haque-automotive" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+    <a href="mailto:mdabadulhaque4886@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
   </div>
-  <button id="backToTop" aria-label="Back to top" class="opacity-0 invisible w-11 h-11 rounded-full bg-primary text-white flex items-center justify-center fixed bottom-6 right-6 shadow-lg transition-all duration-300 hover:bg-primary-dark">
-    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
-  </button>
 </footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
 
 <script>
 (function () {
   'use strict';
 
-  /* ===== Dark mode ===== */
-  const root = document.documentElement;
-  const darkToggle = document.getElementById('darkModeToggle');
-  const stored = localStorage.getItem('theme');
-  const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-
-  if (stored === 'dark' || (!stored && prefersDark)) root.classList.add('dark');
-
-  darkToggle.addEventListener('click', function () {
-    root.classList.toggle('dark');
-    localStorage.setItem('theme', root.classList.contains('dark') ? 'dark' : 'light');
+  var header = document.getElementById('siteHeader');
+  window.addEventListener('scroll', function () {
+    header.classList.toggle('scrolled', window.scrollY > 12);
   });
 
-  /* ===== Mobile menu ===== */
-  const hamburgerBtn = document.getElementById('hamburgerBtn');
-  const closeMenuBtn = document.getElementById('closeMenuBtn');
-  const mobileMenu = document.getElementById('mobileMenu');
-  const mobileLinks = document.querySelectorAll('.mobile-link');
+  var menuToggle = document.getElementById('menuToggle');
+  var menuClose = document.getElementById('menuClose');
+  var mobileNav = document.getElementById('mobileNav');
+  var mobileLinks = document.querySelectorAll('.mobile-link');
 
-  function openMenu() {
-    mobileMenu.classList.add('open');
-    hamburgerBtn.setAttribute('aria-expanded', 'true');
+  function openNav() {
+    mobileNav.classList.add('open');
+    menuToggle.setAttribute('aria-expanded', 'true');
     document.body.style.overflow = 'hidden';
   }
-  function closeMenu() {
-    mobileMenu.classList.remove('open');
-    hamburgerBtn.setAttribute('aria-expanded', 'false');
+  function closeNav() {
+    mobileNav.classList.remove('open');
+    menuToggle.setAttribute('aria-expanded', 'false');
     document.body.style.overflow = '';
   }
-  hamburgerBtn.addEventListener('click', openMenu);
-  closeMenuBtn.addEventListener('click', closeMenu);
-  mobileLinks.forEach(function (link) { link.addEventListener('click', closeMenu); });
+  menuToggle.addEventListener('click', openNav);
+  menuClose.addEventListener('click', closeNav);
+  mobileLinks.forEach(function (link) { link.addEventListener('click', closeNav); });
 
-  /* ===== Scroll reveal via IntersectionObserver ===== */
-  const revealEls = document.querySelectorAll('.reveal');
-  const observer = new IntersectionObserver(function (entries) {
+  var reveals = document.querySelectorAll('.reveal');
+  var observer = new IntersectionObserver(function (entries) {
     entries.forEach(function (entry) {
       if (entry.isIntersecting) {
-        entry.target.classList.add('is-visible');
+        entry.target.classList.add('in-view');
         observer.unobserve(entry.target);
       }
     });
   }, { threshold: 0.15 });
-  revealEls.forEach(function (el) { observer.observe(el); });
+  reveals.forEach(function (el) { observer.observe(el); });
 
-  /* ===== Back to top ===== */
-  const backToTop = document.getElementById('backToTop');
+  var toTop = document.getElementById('toTop');
   window.addEventListener('scroll', function () {
-    if (window.scrollY > 400) {
-      backToTop.classList.remove('opacity-0', 'invisible');
-    } else {
-      backToTop.classList.add('opacity-0', 'invisible');
-    }
+    toTop.classList.toggle('show', window.scrollY > 420);
   });
-  backToTop.addEventListener('click', function () {
+  toTop.addEventListener('click', function () {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
 
-  /* ===== QR code generation ===== */
-  const qrContainer = document.getElementById('qrcode');
+  var qrContainer = document.getElementById('qrcode');
   if (window.QRCode && qrContainer) {
     new QRCode(qrContainer, {
       text: window.location.href,
-      width: 160,
-      height: 160,
+      width: 150,
+      height: 150,
       colorDark: '#000000',
       colorLight: '#ffffff',
       correctLevel: QRCode.CorrectLevel.H
     });
   }
 
-  /* ===== Download QR ===== */
-  const downloadQrBtn = document.getElementById('downloadQrBtn');
-  downloadQrBtn.addEventListener('click', function () {
-    const canvas = qrContainer.querySelector('canvas');
-    const img = qrContainer.querySelector('img');
-    const link = document.createElement('a');
-    link.download = 'rakibul-hassan-cv-qr.png';
+  document.getElementById('qrDownload').addEventListener('click', function () {
+    var canvas = qrContainer.querySelector('canvas');
+    var img = qrContainer.querySelector('img');
+    var link = document.createElement('a');
+    link.download = 'md-abadul-haque-cv-qr.png';
     if (canvas) {
       link.href = canvas.toDataURL('image/png');
     } else if (img) {
