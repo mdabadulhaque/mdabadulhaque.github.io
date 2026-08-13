@@ -266,7 +266,7 @@
     color: #a8abb4;
     font-size: 14.5px;
     max-width: 560px;
-    margin-bottom: 40px;
+    margin-bottom: 6px;
     line-height: 1.7;
   }
 
@@ -530,6 +530,78 @@
     .skill-grid, .cert-grid, .portfolio-grid, .contact-grid { grid-template-columns: 1fr; }
     .cv-panel { padding: 34px 26px; }
   }
+  
+  /* ---------- OJT PROMO BOX ---------- */
+  .ojt-promo-box{
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(235,10,30,0.35);
+  background: linear-gradient(135deg, rgba(235,10,30,0.12), rgba(0,0,0,0.45));
+  padding: 10px 18px;
+  border-radius: 12px;
+  text-align: center;
+  max-width: 360px;
+  margin: 8px auto 14px auto;
+  backdrop-filter: blur(6px);
+}
+.ojt-promo-box h4{
+  color: #ff2a2a;
+  margin: 0 0 3px 0;
+  font-size: 14px;
+  letter-spacing: 1px;
+  position: relative;
+  z-index: 2;
+}
+.ojt-promo-box p{
+  color: #fff;
+  font-size: 12px;
+  margin: 0;
+  font-weight: 600;
+  position: relative;
+  z-index: 2;
+}
+.ojt-promo-box span{
+  color: #EB0A1E;
+  font-size: 11px;
+  display: block;
+  margin-top: 3px;
+  position: relative;
+  z-index: 2;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  animation: textBlink 1.5s infinite;
+}
+.ojt-promo-box .watermark{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  opacity: 0.18;
+}
+.ojt-promo-box .watermark img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+.ojt-promo-box .shine{
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent);
+  animation: shineMove 3s infinite;
+  z-index: 2;
+}
+@keyframes shineMove{
+  0%{left: -100%;} 100%{left: 150%;}
+}
+@keyframes textBlink{
+  0%,100%{opacity: 1;} 50%{opacity: 0.6;}
+}
 </style>
 </head>
 
@@ -572,7 +644,15 @@
 
   <h1>Md Abadul Haque</h1>
   <h2>Toyota TEAM 21 Trained Automotive Technician</h2>
-  <p class="hero-tagline">TESDA NC II Certified &nbsp;|&nbsp; TMP Tech Batch 25 &nbsp;|&nbsp; 640 Hours Dealership OJT</p>
+  <p class="hero-tagline">TESDA NC II Certified &nbsp;|&nbsp; TMP Tech Batch 25 &nbsp;|&nbsp; Toyota Dealership OJT</p>
+  
+    <div class="ojt-promo-box">
+      <div class="watermark"><img src="teampic.jpeg" alt=""></div>
+      <div class="shine"></div>
+      <h4>OJT IN PROGRESS</h4>
+      <p>TMP Santa Rosa</p>
+      <span>More Updates Coming Soon...</span>
+    </div>
 
   <div class="hero-actions">
     <a href="./cv.pdf" download class="btn btn-primary"><i class="fa-solid fa-download"></i> Download CV</a>
@@ -621,11 +701,11 @@
     <ol class="timeline">
       <li class="timeline-item reveal">
         <div class="timeline-card">
-          <p class="timeline-date">2024 – 2026</p>
+          <p class="timeline-date">2025 – 2027</p>
           <h3>Toyota Motor Philippines School of Technology — TMP Tech</h3>
-          <p class="timeline-sub">2-Year Toyota General Job Course · Batch 25</p>
+          <p class="timeline-sub">2-Year Toyota General Job Course · Higher National Diploma(Automotive Engineering)</p>
           <ul>
-            <li><i class="fa-solid fa-id-card"></i> TESDA Reg: NC I [2015-04031099], NC II [2015-04032100]</li>
+            <li><i class="fa-solid fa-id-card"></i> TESDA Reg: NC I [2025-202520237], NC II [2026-202520237]</li>
             <li><i class="fa-solid fa-certificate"></i> Toyota TEAM 21 + AQF Aligned Curriculum</li>
             <li><i class="fa-solid fa-industry"></i> State-of-the-Art Facilities, Fast-Track Curriculum</li>
           </ul>
@@ -637,15 +717,25 @@
           <p class="timeline-date">2024 – 2025 · 1 Year Completed</p>
           <h3>Nilai University, Malaysia</h3>
           <p class="timeline-sub">BBA in Digital Marketing</p>
-          <ul><li><i class="fa-solid fa-globe"></i> International Business Exposure</li></ul>
+          <ul><li><i class="fa-solid fa-globe"></i>Malaysia, International Business Exposure</li></ul>
         </div>
       </li>
 
       <li class="timeline-item reveal">
         <div class="timeline-card">
-          <p class="timeline-date">2023</p>
-          <h3>HSC, Business Studies</h3>
-          <p class="timeline-sub">Bangladesh</p>
+          <p class="timeline-date">2021 - 2023</p>
+          <h3>Khurram khan chowdhury degree college</h3>
+		  <p class="timeline-sub">HSC, Higher Secondary Certificate in Business management</p>
+          <ul><li><i class="fa-solid fa-globe"></i>Bangladesh</li></ul>
+        </div>
+      </li>
+	  
+	  <li class="timeline-item reveal">
+        <div class="timeline-card">
+          <p class="timeline-date">2019 - 2021</p>
+          <h3>Imam hossain high school</h3>
+		  <p class="timeline-sub">SSC, Secondary School Certificate</p>
+          <ul><li><i class="fa-solid fa-globe"></i>Bangladesh</li></ul>
         </div>
       </li>
     </ol>
